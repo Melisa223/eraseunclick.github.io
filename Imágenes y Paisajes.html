@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<header>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script defer src="./main.js"></script>  
+</header>
+
+<body>
+<div class="row"></div>
+    <a href="./index.html"><li></li><img src="./imagenes/Íconos animados/hogar.gif" alt="" width="100px" height="100px"></a>
+</div>
+
+<div class="presentación">
+    <h1>DESTINO SANTA FE CIUDAD | SANTA FE | TURISMO NACIONAL</h1>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/je6pnZAs284?si=OAP8TcCXSTGUY2EU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div id="contenido1">
+        <p>Uno de los destinos turístico es la ciudad capital de Santa Fe, nos vamos maravillados por este lugar que tiene todo para ser visitado.
+        La comunidad Argentinos x Argentina tiene como finalidad principal difundir y fomentar el turismo nacional tratando de incentivar por diferentes medios, tanto a los habitantes de nuestro país como a todas aquellas personas que provengan del exterior, a que recorran y disfruten de la enorme diversidad que ofrece nuestro país a la hora de hablar de turismo.</p>
+    </div>
+    <button onclick="muestra_oculta('contenido1')" class="btn btn-primary" form="contenido1">+</button>    
+</div>
+
+<div class="titulo1">
+    <h1>IMÁGENES Y PAISAJES SANTAFESINOS</h1>
+</div>
+
+    <div class="contenedor1">    
+        <div class="caja1">
+            <div class="row">
+                <div class="col-12">
+                    <div id="carouselSantaFe" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="2"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="3"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="4"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="5"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="6"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="7"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="8"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="9"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="10"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="11"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="12"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="13"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="14"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="15"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="16"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="17"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="18"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="19"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="20"></button>
+                            <button type="button" data-bs-target="#carouselSantaFe" data-bs-slide-to="21"></button>
+                        </div>
+   
+                        <div class="carousel-inner">
+                            
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen1')"
+                                            onmouseleave="oculta('resumen1')">
+                                        <img src="./imagenes/Imágenes y paisajes/1.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen1" class="resumen1">
+                                        <p>BANDERA DE SANTA FE</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen2')"
+                                            onmouseleave="oculta('resumen2')">
+                                        <img src="./imagenes/Imágenes y paisajes/SANTA FE.png" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen2" class="resumen1">
+                                        <p>ESCUDO DE SANTA FE</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item active">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen3')"
+                                            onmouseleave="oculta('resumen3')">
+                                        <img src="./imagenes/Imágenes y paisajes/Ciudad-de-Santa-Fe-Rio.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Vista de ambos puentes desde arriba">
+                                    </button>
+                                    <div id="resumen3" class="resumen1">
+                                        <p>COSTANERA. VISTA DE AMBOS PUENTES DESDE ARRIBA DE DÍA</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                          
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen4')"
+                                            onmouseleave="oculta('resumen4')">
+                                        <img src="./imagenes/Imágenes y paisajes/Postal_Santa_Fe-costanera de noche.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen4" class="resumen1">
+                                        <p>COSTANERA. VISTA DE AMBOS PUENTES DESDE ARRIBA DE NOCHE</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen5')"
+                                            onmouseleave="oculta('resumen5')">
+                                        <img src="./imagenes/Imágenes y paisajes/4 - copia.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen5" class="resumen1">
+                                        <p>VISTA DE LA CIUDAD DESDE EL HUMEDAL</p>
+                                    </div>
+                                </div>
+                            </div>
+                        
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen6')"
+                                            onmouseleave="oculta('resumen6')">
+                                        <img src="./imagenes/Imágenes y paisajes/8.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen6" class="resumen1">
+                                        <p>VISTA DEL RÍO PARANÁ</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen7')"
+                                            onmouseleave="oculta('resumen7')">
+                                        <img src="./imagenes/Imágenes y paisajes/5.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen7" class="resumen1">
+                                        <p>CORREDOR TURÍSTICO SANTAFESINO</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen8')"
+                                            onmouseleave="oculta('resumen8')">
+                                        <img src="./imagenes/Imágenes y paisajes/8 - copia.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen8" class="resumen1">
+                                        <p>CASCADA DEL ARROYO PAVÓN EN SANTA FE</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen9')"
+                                            onmouseleave="oculta('resumen9')">
+                                        <img src="./imagenes/Imágenes y paisajes/Casa de gobierno.jfif" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen9" class="resumen1">
+                                        <p>CASA DE GOBIERNO DE LA CIUDAD</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen10')"
+                                            onmouseleave="oculta('resumen10')">
+                                        <img src="./imagenes/Imágenes y paisajes/catedral.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen10" class="resumen1">
+                                        <p>IGLESIA METROPOLITANA CATEDRAL</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen11')"
+                                            onmouseleave="oculta('resumen11')">
+                                        <img src="./imagenes/Imágenes y paisajes/Costanera Oeste.jfif" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen11" class="resumen1">
+                                        <p>SENDERO COSTANERA OESTE</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen12')"
+                                            onmouseleave="oculta('resumen12')">
+                                        <img src="./imagenes/Imágenes y paisajes/Faro.jfif" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen12" class="resumen1">
+                                        <p>FARO DE LA CIUDAD</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen13')"
+                                            onmouseleave="oculta('resumen13')">
+                                        <img src="./imagenes/Imágenes y paisajes/Iglesia de Guadalupe.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen13" class="resumen1">
+                                        <p>IGLESIA DE GUADALUPE VISTA DESDE ARRIBA</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen14')"
+                                            onmouseleave="oculta('resumen14')">
+                                        <img src="./imagenes/Imágenes y paisajes/Plaza-25-de-mayo-santa-fe-773x458.jpeg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen15" class="resumen1">
+                                        <p>PLAZA 25 DE MAYO</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen16')"
+                                            onmouseleave="oculta('resumeN16')">
+                                        <img src="./imagenes/Imágenes y paisajes/puente-colgante-santa.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen16" class="resumen1">
+                                        <p>PUENTE COLGANTE DE DÍA</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen17')"
+                                            onmouseleave="oculta('resumen17')">
+                                        <img src="./imagenes/Imágenes y paisajes/puente4.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen17" class="resumen1">
+                                        <p>ATARDECER EN EL PUENTE COLGANTE</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen18')"
+                                            onmouseleave="oculta('resumen18')">
+                                        <img src="./imagenes/Imágenes y paisajes/puente2.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen18" class="resumen1">
+                                        <p>POSTAL CON EL CARTEL DE LA CIUDAD</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen19')"
+                                            onmouseleave="oculta('resumen19')">
+                                        <img src="./imagenes/Imágenes y paisajes/Parque Garay.jfif" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen19" class="resumen1">
+                                        <p>PARQUE GARAY</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen20')"
+                                            onmouseleave="oculta('resumen20')">
+                                        <img src="./imagenes/Imágenes y paisajes/parquesur.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen20" class="resumen1">
+                                        <p>PARQUE SUR</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="muestra-oculta">
+                                    <button class="boton"
+                                            onmouseenter="muestra('resumen21')"
+                                            onmouseleave="oculta('resumen21')">
+                                        <img src="./imagenes/Imágenes y paisajes/ParqueFederal.jpg" 
+                                             class="d-block w-100" 
+                                             alt="Costanera Oeste">
+                                    </button>
+                                    <div id="resumen21" class="resumen1">
+                                        <p>PARQUE FEDERAL</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+              
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselSantaFe" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Anterior</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselSantaFe" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Siguiente</span>
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<style>
+        body {
+            margin: 100px;
+            padding: 10px;
+            background-image: url('./imagenes/fondo4.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <div class="row"></div>
+        <a href="./index.html"><li></li><img src="./imagenes/Íconos animados/hogar.gif" alt="" width="100px" height="100px"></a>
+    </div>
+</body>
+
+</html>
+
+
